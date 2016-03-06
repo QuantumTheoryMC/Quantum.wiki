@@ -1,2 +1,1 @@
-QuantumAPI is a modding api like forge which adds blocks,items,armor,etc....
-QuantumAPI is currently in Work in progress
+QuantumAPI is a new modding platform and is currently work in progress
