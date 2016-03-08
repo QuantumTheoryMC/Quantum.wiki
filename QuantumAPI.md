@@ -1,1 +1,1 @@
-QuantumAPI is a new modding platform and is currently work in progress
+Quantum API is a new modding platform for the Minecraft client and server, and is currently a work in progress.
